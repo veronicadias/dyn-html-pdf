@@ -1,0 +1,28 @@
+<head>
+    <meta charset="utf-8">
+    <title>Levantamiento DNRPA Inhibición - NOTA PLAN DE PAGO</title>
+    <style>
+    #paper {font-family: "Times New Roman";font-size: 12px;text-align: justify;}
+    #pageHeader {width: 100%;}
+    #placeDate {text-align: right;}
+    #procuratorName {margin-top: 10px;margin-bottom: 10px;}
+    i {background-color: greenyellow;}
+    #cancelationInfo {font-size: 10px;font-weight: bold;}
+    #pageBody {text-indent: 30mm;text-align: justify;text-justify: inter-word;font-weight: normal;}
+    #pageFooter {font-family: "Times New Roman";font-size: 12px;}
+    </style>
+</head>
+<body>
+    <div id="paper">
+        <div align="left">
+            <img src="data:image/jpg;base64, {{imagen}}"width="auto" height="90px">
+        </div>
+        <div id="placeDate" align="right">Cordoba, {{fecha}}</div>
+        <div id="procuratorName" align="left">Sr./Sra. Procurador Fiscal<br>Dr./Dra. {{object.NOMBRE_ABOGADO}}</div>
+        <div id="cancelationInfo" align="right">Liq. Jud.: {{object.NRO_LIQUIDACION}}<br>Autos: "DGR DE LA PCIA DE CBA. C/<br>{{object.CONTRIBUYENTE}}<br>EXPEDIENTE N° {{object.NRO_EXPEDIENTE}}</div>
+        <div id="pageBody"><br><p>Visto lo solicitado en nota y autos de referencia, y tomando en consideración que mediante informe del Sistema {{object.ORIGEN}} informa que para la liquidación judicial n° {{object.NRO_LIQUIDACION}} la misma se encuentra afectada al plan de pago n° {{object.PLAN_PAGO}}, se autoriza el levantamiento de la Inhibición trabada ante el Registro de la Propiedad Automotor, que recae sobre el demandado {{object.DESTINATARIO}} - DNI/CUIT {{object.DESTINATARIO_DNI}}.</p>
+        <p>Asimismo, una vez autorizado el levantamiento, deberá verificarse el cumplimiento del plan de pago, debiendo, cuando se verifique el incumplimiento en el pago de tres (3) cuotas,consecutivas o no, o cuando a los sesenta (60) días corridos del vencimiento de la última cuota solicitada, no se hubiera cancelado íntegramente el plan de facilidades de pago, proseguir con la ejecución y solicitar nuevamente la traba de la medida cautelar, atento haber operado de pleno derecho la caducidad del plan de pago, conforme lo establecido por la R.N. N° 01/2023, art. 86 de la DGR. </p>
+        <p>Sin otro particular, saludo a usted atte.-</p></div>
+        <div id="pageFooter"><p>Recibido:___________________<br></p><p>Fecha:_____/_____/__________</p></div>
+    </div>
+</body>
