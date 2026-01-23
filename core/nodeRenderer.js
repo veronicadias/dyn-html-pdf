@@ -7,11 +7,11 @@ const renderBox = require('../renderers/box');
 
 module.exports = function renderNode(node, doc, {x, y, width}, styles) {
   if (node.type === 'tag') {
-    console.log(node.type,"Rendering node:", node.name);
+    console.log(node.type,"Rendering node:", node.name, node.children);
     switch (node.name) {
-    //   case 'br':
-    //     doc.moveDown(0.5);
-    //     return;
+      // case 'br':
+      //   doc.moveDown(0.5);
+      //   return;
       case 'table':
         return renderTable(node, doc, styles);
       case 'p':

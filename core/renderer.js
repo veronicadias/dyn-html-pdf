@@ -87,7 +87,7 @@ exports.generatePdf = ({ html, output }) => {
 
     function walk(nodes) {
       nodes.forEach(node => {
-        console.log("Rendering node:", getLayout(doc));
+        console.log("walk Rendering node:", getLayout(doc));
         renderNode(node, doc, getLayout(doc), styles);
         if (node.children) walk(node.children);
       });
