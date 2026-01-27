@@ -7,7 +7,7 @@ const renderBox = require('../renderers/box');
 
 module.exports = function renderNode(node, doc, {x, y, width}, styles) {
   if (node.type === 'tag') {
-    console.log(node.type,"Rendering node:", node.name, node.children);
+  //  console.log("=======================\n", node.type,"Rendering node:", node.name);
     switch (node.name) {
       // case 'br':
       //   doc.moveDown(0.5);
@@ -27,7 +27,7 @@ module.exports = function renderNode(node, doc, {x, y, width}, styles) {
         if (styles.border) {
           return renderBox(doc, node, styles);
         }
-        return renderGeneric(node, doc, {x, y, width}, styles);
+       return renderGeneric(node, doc, {x, y, width}, styles);
     }
   }
 };

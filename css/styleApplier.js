@@ -1,7 +1,7 @@
 const { mmToPt } = require('../utils/unitConverter');
 
 module.exports = function applyStyles(doc, style) {
-  console.log("Applying styles1111111111:", style);
+//  console.log("Applying styles1111111111:", style);
   if (!style) return;
 
   if (style['font-size']) doc.fontSize(parseInt(style['font-size']));

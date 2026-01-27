@@ -69,6 +69,21 @@ const { get } = require('http');
 //   });
 // };
 
+
+function logNode(node, indent = 0) {
+  const pad = ' '.repeat(indent);
+
+  if (node.type === 'text') {
+    console.log(`${pad}- TEXT: "${node.data.replace(/\n/g, '\\n')}"`);
+    return;
+  }
+
+  if (node.type === 'tag') {
+    console.log(`${pad}- TAG: <${node.name}>`);
+    node.children?.forEach(child => logNode(child, indent + 2));
+  }
+}
+
 exports.generatePdf = ({ html, output }) => {
   return new Promise((resolve, reject) => {
     const doc = createDocument();
@@ -87,8 +102,12 @@ exports.generatePdf = ({ html, output }) => {
 
     function walk(nodes) {
       nodes.forEach(node => {
-        console.log("walk Rendering node:", getLayout(doc));
+
+logNode(node)
+
+       // console.log("walk Rendering node:", getLayout(doc));
         renderNode(node, doc, getLayout(doc), styles);
+      //  console.log("-------> \n",node.children, "\n------------")
         if (node.children) walk(node.children);
       });
     }

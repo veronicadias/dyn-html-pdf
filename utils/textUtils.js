@@ -4,16 +4,30 @@
 //     .map(c => c.data)
 //     .join('') || '';
 // };
-function getText(node) {
+function getText(node, y) {
   let text = '';
 
+      console.log("NODE TYPE", node.type)
+      console.log("NODE NAME", node.name)
+
+      console.log("NODE ´PREV", node.prev)
+
+     const  aa = node.prev
+
+  if (node.type === 'tag' && node.name === 'br' || aa?.type === 'tag' && aa?.name === 'br'  ) {
+
+    console.log("ACACASCASCACASC", y)
+
+
+
   
-  if (node.type === 'tag' && node.name === 'br') {
-    return '\n';
+  return (+y+15)
+
   }
   if (node.type === 'text') {
-    console.log("Text node data:", node.data);
-    return node.data;
+    console.log("Text node data:", node.data); 
+    return y 
+  //  return node.data;
   }
 
   if (node.children) {
@@ -23,7 +37,9 @@ function getText(node) {
     });
   }
 
-  return text;
+return y
+
+ // return text;
 }
 
 module.exports = getText;

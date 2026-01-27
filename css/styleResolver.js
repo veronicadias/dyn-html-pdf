@@ -14,7 +14,7 @@ const cssParser = require('./cssParser');
 module.exports = function styleResolver(node, styles = {}) {
   // let styles = {};
   let parseo;
-  console.log(node,"Resolving styles for node11111:", node.tagName, node.attribs['style']);
+ // console.log(node,"Resolving styles for node11111:", node.tagName, node.attribs['style']);
 
   if (node.getAttribute) {
     console.log("node.getAttribute styles for node:", node.getAttribute);
@@ -34,7 +34,7 @@ module.exports = function styleResolver(node, styles = {}) {
       styles.border = parseInt(node.getAttribute('border'));
   } else {
     console.log("No getAttribute method on node:", node);
-    styles = node.attribs['style'].split(';')
+    styles = node?.attribs?.['style']?.split(';')
     .map(r => r.trim())
     .filter(Boolean)
     .reduce((obj, rule) => {
