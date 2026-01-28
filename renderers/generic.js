@@ -24,6 +24,7 @@ module.exports = function renderGeneric(node, doc,{ x, y, width }, styles) {
     node.children.forEach(child => {
       if (child.type === 'text' && child.data.trim() !== '' || (child.type === "tag" && child.name ==="br")  ) {
         console.log(child.data,x,y,"width 111111111111", width);
+        child.data = child.data.trim();
         const yy =getText(child, y)
       //  console.log("Rendering text:", text);
 
@@ -33,6 +34,9 @@ module.exports = function renderGeneric(node, doc,{ x, y, width }, styles) {
 
 
         doc.text(child.data,x,yy,{width, align: align, continue: true});
+        // const text =getText(child.data)
+        // console.log("Rendering text:", text);
+        // doc.text(child.data,{width, align: align});
       }
     });
   }

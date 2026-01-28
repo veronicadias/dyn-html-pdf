@@ -25,9 +25,12 @@ function getText(node, y) {
 
   }
   if (node.type === 'text') {
-    console.log("Text node data:", node.data); 
-    return y 
-  //  return node.data;
+    // CAMBIO CON ROMI
+    // return y 
+  // CAMBIO CON ROMI
+    node.data = node.data.trim();
+    console.log("Text node data:", node.data);
+    return node.data;
   }
 
   if (node.children) {
