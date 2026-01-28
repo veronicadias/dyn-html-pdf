@@ -1,0 +1,35 @@
+<head>
+    <meta charset="utf-8">
+    <title>Levantamiento DNRPA Inhibición - NOTA PLAN DE PAGO</title>
+</head>
+<body>
+        <div style="text-align: right;">
+            <img src="data:image/jpg;base64, {{imagen}}"width="auto" height="90px">
+        </div>
+        <div style="font-family: 'Times New Roman';font-size: 12px;text-align: right;" >
+            Cordoba, {{fecha}}
+        </div>
+        <div style="font-family: 'Times New Roman';font-size: 10px;text-align:left">
+            Sr./Sra. Procurador Fiscal<br>
+            Dr./Dra. {{object.NOMBRE_ABOGADO}}
+        </div>
+        <div style="font-size: 10px;font-weight: bold;text-align:right" >
+            Liq. Jud.: {{object.NRO_LIQUIDACION}}<br>
+            Autos: "DGR DE LA PCIA DE CBA. C/<br>
+            {{object.CONTRIBUYENTE}}<br>
+            EXPEDIENTE N° {{object.NRO_EXPEDIENTE}}
+        </div>
+        <div 
+        style="text-indent:30mm;text-align: justify;text-justify: inter-word;font-family: 'Times New Roman'"><br>
+        <p >Visto lo solicitado en nota y autos de referencia, y tomando en consideración 
+            que mediante informe del Sistema {{object.ORIGEN}} informa que para la 
+            liquidación judicial n° {{object.NRO_LIQUIDACION}} la misma se encuentra 
+            afectada al plan de pago n° {{object.PLAN_PAGO}}, se autoriza el levantamiento 
+            de la Inhibición trabada ante el Registro de la Propiedad Automotor, 
+            que recae sobre el demandado {{object.DESTINATARIO}} - DNI/CUIT {{object.DESTINATARIO_DNI}}.
+        </p>
+        <p style="font-family: 'Times New Roman';font-size: 12px;">
+            Recibido:___________________<br>
+            Fecha:_____/_____/__________</p>
+        </div>
+</body>
