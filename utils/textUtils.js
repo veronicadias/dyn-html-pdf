@@ -10,7 +10,7 @@ function getText(node, y) {
       console.log("NODE TYPE", node.type)
       console.log("NODE NAME", node.name)
 
-      console.log("NODE ´PREV", node.prev)
+      console.log("NODE PREV", node.prev)
 
      const  aa = node.prev
 
