@@ -24,7 +24,7 @@ const Handlebars = require('handlebars');
 // const { generatePdf } = require('./dynamic-html-pdf');
 
 // 1. Leer template HTML
-const htmlTemplate = fs.readFileSync('./carta2.html', 'utf8');
+const htmlTemplate = fs.readFileSync('./cidi1.html', 'utf8');
 // console.log("HTML Template:", htmlTemplate);
 
 // 2. Compilar template
@@ -49,7 +49,7 @@ const html = template({
 // const stream = fs.createWriteStream('salida.pdf');
 // 4. Generar PDF
 (async () => {
-  console.log("Generating PDF with HTML:", html);
+  // console.log("Generating PDF with HTML:", html);
   await generatePdf({
     html,//stream,
     output: './nota-plan-pago.pdf'

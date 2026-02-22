@@ -19,6 +19,18 @@ module.exports = function renderNode(node, doc, {x, y, width}, styles) {
 
       case 'img':
         return renderImage(node, doc);
+      case 'h1':
+        return renderHeader(node, doc);
+      case 'h2':
+        return renderHeader(node, doc);
+      case 'h3':
+        return renderHeader(node, doc);
+      case 'h4':
+        return renderHeader(node, doc);
+      case 'h5':
+        return renderHeader(node, doc);
+      case 'h6':
+        return renderHeader(node, doc);
 
       case 'div':
         if (node.attribs?.id === 'pageHeader') {

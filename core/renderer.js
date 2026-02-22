@@ -96,7 +96,7 @@ exports.generatePdf = ({ html, output }) => {
     if (output) doc.pipe(fs.createWriteStream(output));
 
     const dom = parseHtml(html);
-    // console.log("Parsed DOM:", dom);
+    console.log("Parsed DOM:", dom);
     const styles = parseCss(html);
     console.log("Parsed CSS styles renderer:", styles);
 

@@ -1,0 +1,21 @@
+{
+  "name": "dynamic-html-pdf",
+  "version": "1.0.1",
+  "description": "Create dynamic PDF from Handlebar template",
+  "main": "main.js",
+  "scripts": {},
+  "keywords": [],
+  "devDependencies": {
+    "fs": "0.0.1-security",
+    "pdfkit": "0.13.0"
+  },
+  "dependencies": {
+    "cheerio": "^1.0.0-rc.12",
+    "css": "^3.0.0",
+    "fs": "0.0.1-security",
+    "handlebars": "^4.7.8",
+    "htmlparser2": "^10.1.0",
+    "node-html-parser": "^7.0.2",
+    "pdfkit": "0.13.0"
+  }
+}

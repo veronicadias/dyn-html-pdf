@@ -14,7 +14,8 @@ function getText(node, y) {
 
      const  aa = node.prev
 
-  if (node.type === 'tag' && node.name === 'br' || aa?.type === 'tag' && aa?.name === 'br'  ) {
+  if (node.type === 'tag' && node.name === 'br' 
+    || aa?.type === 'tag' && aa?.name === 'br'  ) {
 
     console.log("ACACASCASCACASC", y)
 
